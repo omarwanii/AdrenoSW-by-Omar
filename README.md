@@ -1,4 +1,4 @@
-# Adreno-by-Omar network switcher toggle
+# AdrenoSW-by-Omar network switcher toggle
 # 5G Network Switcher
 
 A lightweight, root-based 5G network mode toggle for Android. Easily force and switch between **5G (NR)**, **4G (LTE)**, and **3G (WCDMA)** preferred network modes without digging through hidden engineering menus (`*#*#4636#*#*`).
