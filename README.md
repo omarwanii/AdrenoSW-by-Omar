@@ -50,7 +50,7 @@ A lightweight, root-based 5G network mode toggle for Android. Easily force and s
 * **Via KernelSU / APatch WebUI:** Open your root manager, tap **Open / WebUI** next to the module, and select your preferred network mode.
 * **Via Terminal / Termux:**
   ```bash
-  su -c [your-command-name]
+  su -c [code will be shared]
   ```
 
 ---
