@@ -63,5 +63,5 @@ A lightweight, root-based 5G network mode toggle for Android. Easily force and s
 ---
 
 ## 📄 License
-This project is completely developed from scratch by omarwanii (any bugs reported shall be fixed accordingly)
-This project is open-source and available under the [MIT License](LICENSE).
+* This project is completely developed from scratch by omarwanii (any bugs reported shall be fixed accordingly).
+* This project is open-source and available under the [MIT License](LICENSE).
